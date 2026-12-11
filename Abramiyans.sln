@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Begins", "Begins", "{64B0CB78-0BF8-4BF6-A5FA-92C5DEB7C76B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Integers", "Integers", "{73ECA871-2B6E-4CA4-8130-74F94027B5E1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Bool", "Bool", "{62B8AE45-E161-4FC1-9490-31CD0380100F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Case", "Case", "{1485EBC7-81F0-4B74-B03F-12551CBCFF01}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "If", "If", "{BB0EF702-D58A-4CF1-9702-B0FD9B69EB0A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "For", "For", "{40012EFD-C9F4-467C-9A8C-CC3087A0409A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "While", "While", "{F5274E8F-B193-44F8-9C7A-70DAD1397A73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Begin30", "Begin30\Begin30.csproj", "{FD34B22A-918D-46F7-A43A-C05AB6940A53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD34B22A-918D-46F7-A43A-C05AB6940A53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD34B22A-918D-46F7-A43A-C05AB6940A53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD34B22A-918D-46F7-A43A-C05AB6940A53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD34B22A-918D-46F7-A43A-C05AB6940A53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FD34B22A-918D-46F7-A43A-C05AB6940A53} = {64B0CB78-0BF8-4BF6-A5FA-92C5DEB7C76B}
+	EndGlobalSection
+EndGlobal
