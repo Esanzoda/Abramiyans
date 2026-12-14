@@ -4,3 +4,8 @@ obj/
 .idea/
 
 .DS_Store
+.json
+.cache
+.info
+.txt
+.dll
