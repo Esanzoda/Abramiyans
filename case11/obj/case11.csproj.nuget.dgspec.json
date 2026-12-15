@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "/Users/orash/RiderProjects/Abramiyans/Case11/Case11.csproj": {}
+    "/Users/orash/RiderProjects/Abramiyans/Case11/case11.csproj": {}
   },
   "projects": {
-    "/Users/orash/RiderProjects/Abramiyans/Case11/Case11.csproj": {
+    "/Users/orash/RiderProjects/Abramiyans/Case11/case11.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/orash/RiderProjects/Abramiyans/Case11/Case11.csproj",
+        "projectUniqueName": "/Users/orash/RiderProjects/Abramiyans/Case11/case11.csproj",
         "projectName": "Case11",
-        "projectPath": "/Users/orash/RiderProjects/Abramiyans/Case11/Case11.csproj",
+        "projectPath": "/Users/orash/RiderProjects/Abramiyans/Case11/case11.csproj",
         "packagesPath": "/Users/orash/.nuget/packages/",
         "outputPath": "/Users/orash/RiderProjects/Abramiyans/Case11/obj/",
         "projectStyle": "PackageReference",
